@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+    margin-left: 100px;
+    animation: bolo 5s infinite;
+    opacity: 0;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: start;
+    animation: left 2s 1s forwards;
+    opacity: 0;
+}
+
+div {
+    margin-right: 100px;
+    display: flex;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}
+
+.ox {
+    width: 30px;
+}
+
+.login {
+    background-color: black;
+    width: 20px;
+}
+
+article {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+.Frame {
+    width: 400px;
+    margin-top: 80px;
+    margin-right: 100px;
+    animation: right 2s 1s forwards;
+    opacity: 0;
+}
+
+h1 {
+
+    font-size: 60px;
+    line-height: 50px;
+    text-transform: uppercase;
+    color: rgb(6, 6, 76);
+    font-weight: bolder;
+    letter-spacing: -5px;
+    margin-left: 100px;
+}
+
+p {
+    color: rgb(51, 49, 49);
+    font-weight: bolder;
+    margin-left: 100px;
+}
+
+button {
+    border: none;
+    padding: 15px 10px;
+    border-radius: 5px;
+    background-color: chocolate;
+    margin-left: 100px;
+}
+
+@keyframes bolo {
+    from {
+        transform: translateY(-100px);
+    }
+
+    to {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes left {
+    from {
+        transform: translateX(-100px);
+    }
+
+    to {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes right {
+    from {
+        transform: translateX(100px);
+    }
+
+    to {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+:hover.login {
+    background-color: lightskyblue;
+    cursor: pointer;
+}
+
+:hover button {
+    background-color: lightsalmon;
+
+}
+
+@media (max-width:768px) {
+
+    article {
+        flex-direction: column;
+    }
+
+    main {
+        flex-direction: column;
+    }
+
+    .Frame {
+        flex-direction: column;
+    }
+
+    p {
+        margin-left: 0px;
+    }
+
+    h1 {
+        margin-left: 0px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    div {
+        margin-right: 0px;
+    }
+
+    .Frame {
+        margin-right: 0px;
+    }
+    header{
+        margin-left: 0px;
+        padding: 10px 30px;
+    }
+}
